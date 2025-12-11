@@ -91,3 +91,6 @@ testbench.vhd:149:13:@1068ns:(report note): F0 = 0x451C4000     $f0     (+2500.0
 testbench.vhd:149:13:@1069ns:(report note): F1 = 0xC4DAC000     $f1     (-1750.0)dec
 testbench.vhd:149:13:@1070ns:(report note): F2 = 0x443B8000     $f2     (+749.0)dec ($f0 + $f1)
 testbench.vhd:149:13:@1071ns:(report note): F3 = 0xCA8583B0     $f3     (-4 283 520.0)dec ($f0 * $f1)
+
+Link para projeto no EDAPlayground: https://edaplayground.com/x/VDWC
+
